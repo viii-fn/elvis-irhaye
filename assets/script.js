@@ -11,3 +11,9 @@ document.querySelectorAll('.off-screen-menu a').forEach(link => {
     menu.classList.remove('active');
   });
 });
+
+// Footer Auto Update
+let nDate = new Date();
+let year = nDate.getFullYear();
+const footer = document.getElementById('footer');
+footer.innerHTML = '<p style="font-family: monospace;">&copy; ' + year + ' Elvis Irhaye</p>'
